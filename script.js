@@ -611,10 +611,10 @@ scene.add(planet);
 
 // ---- TẠO CÁC VÒNG CHỮ QUAY QUANH HÀNH TINH ----
 const ringTexts = [
-  'Cảm ơn vì tất cả',
-  "THPT Trần Phú Thái Nguyên",
-  "Hoàng Long",
-  "05/04/2026",
+  'yeu Ha Thuy Linhh',
+  "07/12/2007",
+  "Hoang Longg",
+  "08/01/2008",
   ...(window.dataCCD && window.dataCCD.data.ringTexts ? window.dataCCD.data.ringTexts : [])
 ];
 
@@ -819,7 +819,7 @@ let galaxyAudio = null;
 
 function preloadGalaxyAudio() {
   const audioSources = [
-   "AE THEM NHAC TUY NHA"
+   "https://m.zingmp3.vn/bai-hat/Bong-Hoa-Dep-Nhat-Quan-A-P/nQyU2qB7HzAm.html#!"
   ];
 
   const randomIndex = Math.floor(Math.random() * audioSources.length);
