@@ -611,7 +611,7 @@ scene.add(planet);
 
 // ---- TẠO CÁC VÒNG CHỮ QUAY QUANH HÀNH TINH ----
 const ringTexts = [
-  'yeu Ha Thuy Linhh',
+  'yeu Ha Thuy Linhhh',
   "07/12/2007",
   "Hoang Longg",
   "08/01/2008",
